@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "name": "John Smith",
+    "email": "john.smith@email.com",
+    "phone": "+1-555-0123",
+    "foodName": "Margherita Pizza",
+    "address": "123 Main Street, New York, NY 10001",
+    "status": "delivered",
+    "createdAt": "2025-01-08T10:30:00.000Z",
+    "updatedAt": "2025-01-08T12:15:00.000Z"
+  },
+  {
+    "id": 2,
+    "name": "Alice Brown",
+    "email": "alice.brown@email.com",
+    "phone": "+1-555-0456",
+    "foodName": "Grilled Salmon",
+    "address": "456 Oak Avenue, Brooklyn, NY 11201",
+    "status": "out-for-delivery",
+    "createdAt": "2025-01-08T11:45:00.000Z",
+    "updatedAt": "2025-01-08T12:30:00.000Z"
+  },
+  {
+    "id": 3,
+    "name": "Robert Garcia",
+    "email": "robert.garcia@email.com",
+    "phone": "+1-555-0789",
+    "foodName": "Wagyu Beef Burger",
+    "address": "789 Pine Street, Manhattan, NY 10002",
+    "status": "preparing",
+    "createdAt": "2025-01-08T12:00:00.000Z",
+    "updatedAt": "2025-01-08T12:00:00.000Z"
+  }
+]

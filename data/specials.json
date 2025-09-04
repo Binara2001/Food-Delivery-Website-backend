@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Grilled Salmon",
+    "description": "Fresh Atlantic salmon grilled to perfection with herbs and lemon. Served with seasonal vegetables and quinoa.",
+    "imageURL": "https://images.pexels.com/photos/842571/pexels-photo-842571.jpeg",
+    "iconURL": "https://images.pexels.com/photos/46239/salmon-dish-food-meal-46239.jpeg"
+  },
+  {
+    "id": 2,
+    "name": "Truffle Pasta",
+    "description": "Handmade fettuccine pasta with black truffle shavings, parmesan cheese, and creamy garlic sauce.",
+    "imageURL": "https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg",
+    "iconURL": "https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg"
+  },
+  {
+    "id": 3,
+    "name": "Wagyu Beef Burger",
+    "description": "Premium Wagyu beef patty with aged cheddar, caramelized onions, truffle aioli on a brioche bun.",
+    "imageURL": "https://images.pexels.com/photos/1556909/pexels-photo-1556909.jpeg",
+    "iconURL": "https://images.pexels.com/photos/1556909/pexels-photo-1556909.jpeg"
+  },
+  {
+    "id": 4,
+    "name": "Lobster Risotto",
+    "description": "Creamy Arborio rice with fresh Maine lobster, saffron, white wine, and microgreens.",
+    "imageURL": "https://images.pexels.com/photos/725991/pexels-photo-725991.jpeg",
+    "iconURL": "https://images.pexels.com/photos/725991/pexels-photo-725991.jpeg"
+  },
+  {
+    "id": 5,
+    "name": "Duck Confit",
+    "description": "Traditional French duck leg slow-cooked in its own fat, served with roasted potatoes and cherry sauce.",
+    "imageURL": "https://images.pexels.com/photos/2641886/pexels-photo-2641886.jpeg",
+    "iconURL": "https://images.pexels.com/photos/2641886/pexels-photo-2641886.jpeg"
+  },
+  {
+    "id": 6,
+    "name": "Seafood Paella",
+    "description": "Authentic Spanish paella with fresh mussels, shrimp, calamari, and saffron rice.",
+    "imageURL": "https://images.pexels.com/photos/321455/pexels-photo-321455.jpeg",
+    "iconURL": "https://images.pexels.com/photos/321455/pexels-photo-321455.jpeg"
+  }
+]

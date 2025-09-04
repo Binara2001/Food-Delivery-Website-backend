@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Sarah Johnson",
+    "imageURL": "https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg",
+    "stars": 5,
+    "review": "Absolutely amazing food and service! The truffle pasta was the best I've ever had. Delivery was quick and everything arrived hot. Highly recommended!"
+  },
+  {
+    "id": 2,
+    "name": "Michael Chen",
+    "imageURL": "https://images.pexels.com/photos/614810/pexels-photo-614810.jpeg",
+    "stars": 4,
+    "review": "Great variety of dishes and excellent quality. The Wagyu burger was incredible. Only minor complaint is that delivery took a bit longer than expected, but worth the wait."
+  },
+  {
+    "id": 3,
+    "name": "Emma Rodriguez",
+    "imageURL": "https://images.pexels.com/photos/712513/pexels-photo-712513.jpeg",
+    "stars": 5,
+    "review": "This is my go-to food delivery service! Consistent quality, fresh ingredients, and the customer service is outstanding. The salmon dish is my favorite."
+  },
+  {
+    "id": 4,
+    "name": "David Thompson",
+    "imageURL": "https://images.pexels.com/photos/1043471/pexels-photo-1043471.jpeg",
+    "stars": 4,
+    "review": "Impressed with the presentation and taste. The seafood paella was authentic and delicious. Packaging was excellent and kept everything fresh."
+  },
+  {
+    "id": 5,
+    "name": "Lisa Wang",
+    "imageURL": "https://images.pexels.com/photos/733872/pexels-photo-733872.jpeg",
+    "stars": 5,
+    "review": "Five stars! The duck confit was restaurant quality. I love that they use high-quality ingredients and the portions are generous. Will definitely order again."
+  },
+  {
+    "id": 6,
+    "name": "James Wilson",
+    "imageURL": "https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg",
+    "stars": 4,
+    "review": "Really good food with creative dishes. The lobster risotto was creamy and flavorful. Easy ordering process and reliable delivery times."
+  }
+]
